@@ -11,15 +11,6 @@ Brand logos for A-Novel interfaces and documentation.
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/a-novel-kit/ui-assets)
 [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/a-novel-kit/ui-assets/main.yaml)](https://github.com/a-novel-kit/ui-assets/actions/workflows/main.yaml)
 
-## What this is
-
-The A-Novel UI assets are the files an interface displays as they are. Each logo ships as responsive
-banners and square application icons, in dark and light modes. A generator renders them from reviewed
-source artwork, which Git LFS stores.
-
-The assets release on their own schedule. The [A-Novel UI](https://github.com/a-novel-kit/uikit)
-components and foundations ship from their own repository.
-
 ## Installation
 
 The packages are published to GitHub Packages, which needs a `read:packages` token even to read. The

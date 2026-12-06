@@ -1,10 +1,12 @@
 # Contributing to A-Novel UI assets
 
-This guide covers what is specific to the UI assets. Set up the shared toolchain with the
-[developer guide](https://a-novel-kit.github.io/stack/), and read the [README](./README.md) first for
-the package map. The
-[libraries, tooling, and platform concepts](https://github.com/a-novel-kit/.github/blob/master/CONTRIBUTING.md)
-hold what is true of every library.
+The A-Novel UI assets are the files an interface displays as they are. Each logo ships as responsive
+banners and square application icons, in dark and light modes.
+
+Set up the shared toolchain with the [developer guide](https://a-novel-kit.github.io/stack/), and
+read the [README](./README.md) first for the package map.
+[Libraries](https://a-novel-kit.github.io/stack/architecture/#libraries) holds what is true of every
+library.
 
 ## What belongs here
 
@@ -13,6 +15,10 @@ often than the components. Components, design tokens, and fonts belong to
 [A-Novel UI](https://github.com/a-novel-kit/uikit).
 
 `packages/images` owns the brand logos and their source artwork.
+
+The assets live apart from A-Novel UI and release on their own schedule, so uikit's CI never
+downloads their Git LFS sources: uikit's Storybook shows them from the published package. Every
+release republishes the whole package, so each size or variant you add ships in every release.
 
 ## Source artwork
 
