@@ -9,7 +9,8 @@ Brand logos for A-Novel interfaces and documentation.
 
 ![GitHub repo file or directory count](https://img.shields.io/github/directory-file-count/a-novel-kit/ui-assets)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/a-novel-kit/ui-assets)
-[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/a-novel-kit/ui-assets/main.yaml)](https://github.com/a-novel-kit/ui-assets/actions/workflows/main.yaml)
+
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/a-novel-kit/ui-assets/main.yaml)
 
 ## Installation
 
